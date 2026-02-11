@@ -9,7 +9,7 @@ Instead of using traditional procedural noise or manual tile-placement, this pro
 
 ## Key Technical Features
 * **Creative Interaction Logic:** I implemented a unique way for CAs to interact with classic game mechanics. For example, in a "Bomberman-style" context, explosions aren't just static damage zones; they act as triggers that cause the surrounding CA-grid to re-iterate or mutate, creating a dynamic, evolving environment.
-* **Rapid Platform Adoption (Java to C#):** This was my first major project using **C# and Unity**. I independently mastered the framework and language within a very short timeframe to meet the technical requirements of my thesis.
+* **Rapid Platform Adoption (Java to C#):** This was my first major project using **C# and Unity**. I independently learned the framework and language within a very short timeframe to meet the technical requirements of my thesis.
 * **Modular Architecture:** I developed a sandbox system where different CA rulesets can be swapped and variables manipulated on the fly to observe generation outcomes in real-time.
 
 ## Implemented Models & Research Focus
